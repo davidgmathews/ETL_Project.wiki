@@ -1,7 +1,7 @@
 # Technical Report
 Joey Ashcroft, David Mathews + Brooke Rodriguez
 
-
+## SUMMARY
 We combined historical Olympic games data, UN health data and World Bank economic data to build a robust demographic picture of the countries that participate in the Olympics. We combined these data sets so an analysis could be performed to determine if a country's available healthcare resources and wealth correlates with an increases in event participation.
 
 ## EXTRACT
