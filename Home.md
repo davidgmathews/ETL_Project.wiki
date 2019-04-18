@@ -9,7 +9,7 @@ Olympic History: CSV - https://www.kaggle.com/dsfgfgdsuioghg/120-years-of-olympi
 
 UN Health: CSV - http://data.un.org/
 
-World Bank: CSV	- https://databank.worldbank.org/data/home.aspx
+World Bank: CSV - https://databank.worldbank.org/data/home.aspx
 
 
 ## TRANSFORM
